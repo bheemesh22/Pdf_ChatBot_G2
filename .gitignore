@@ -1,0 +1,52 @@
+# Python virtual environments and caches
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+doc/_build/
+
+# Node dependencies and build folders
+**/node_modules/
+**/dist/
+**/build/
+.next/
+out/
+.nuxt/
+.svelte-kit/
+
+# Vector storage / uploaded PDFs (user data should not be pushed to GitHub)
+backend/storage/
+backend/vector_store.json
+*.pdf
+
+# Environment variables (Crucial for security!)
+**/.env
+**/.env.local
+**/.env.*.local
+.env
+backend/.env
+
+# IDEs and OS files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
