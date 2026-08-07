@@ -1,6 +1,6 @@
 # PDF ChatBot (RAG Engine)
 
-A full-stack Retrieve-and-Answer (RAG) system built with **FastAPI** (Backend) and **React + TypeScript + Vite** (Frontend). This application allows users to upload PDF documents, parse and index them, and have conversational Q&A sessions using the Google Gemini model.
+A full-stack Retrieve-and-Answer (RAG) system built with **FastAPI** (Backend) and **React + TypeScript + Vite** (Frontend). This application allows users to upload PDF documents, parse and index them, and have conversational Q&A sessions using the Google Gemini model .
 
 ---
 
