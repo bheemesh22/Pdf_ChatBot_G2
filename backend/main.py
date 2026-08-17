@@ -8,7 +8,7 @@ from rag_engine import RAGEngine
 
 app = FastAPI(title="PDF Chatbot RAG API")
 
-# Enable CORS for frontend development
+# Enable CORS for frontend development 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"], # In production, restrict this to the frontend origin
